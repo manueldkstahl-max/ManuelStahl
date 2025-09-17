@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manuel Stahl – Offizielle Website</title>
+  <link rel="icon" type="image/jpeg" href="1346c383-dd53-4650-ae4e-a6552cd00fdd.JPG">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #f8f8f8;
+      color: #222;
+    }
+    header {
+      background: #2c3e50;
+      color: #fff;
+      padding: 2rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      color: #ecf0f1;
+    }
+    nav {
+      margin-top: 1rem;
+    }
+    nav a {
+      color: #ecf0f1;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      margin-top: 0;
+      color: #2c3e50;
+    }
+    h3 {
+      color: #34495e;
+    }
+    .gallery img {
+      width: 100%;
+      max-width: 250px;
+      margin: 0.5rem;
+      border-radius: 8px;
+    }
+    .toggle-content {
+      display: none;
+      margin-top: 1rem;
+    }
+    .toggle-button {
+      background: #2980b9;
+      color: #fff;
+      padding: 0.5rem 1rem;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .notice {
+      background: #f39c12;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      font-weight: bold;
+    }
+    .about-container {
+      display: flex;
+      align-items: flex-start;
+      gap: 1.5rem;
+    }
+    .about-text {
+      flex: 2;
+    }
+    .about-image img {
+      width: 180px;
+      border-radius: 10px;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #34495e;
+      color: #ecf0f1;
+      font-size: 0.9rem;
+    }
+    .social a {
+      margin: 0 0.5rem;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .social img {
+      width: 28px;
+      height: 28px;
+      vertical-align: middle;
+    }
+    a {
+      color: #2980b9;
+    }
+  </style>
+  <script>
+    function toggleAbout() {
+      const content = document.getElementById("about-more");
+      content.style.display = content.style.display === "block" ? "none" : "block";
+    }
+  </script>
+</head>
+<body>
+
+  <div class="notice">Hinweis: Diese Seite befindet sich derzeit im Aufbau.</div>
+
+  <header>
+    <h1>Manuel Stahl</h1>
+    <p>Freischaffender spartenübergreifender Künstler</p>
+    <p>Klangkünstler & Live Musiker als Peter Pan // Soundwerkstatt</p>
+    <nav>
+      <a href="#about">Über mich</a>
+      <a href="#projects">Projekte</a>
+      <a href="#peterpan">Peter Pan // Soundwerkstatt</a>
+      <a href="#events">Termine</a>
+      <a href="#contact">Kontakt</a>
+      <a href="#impressum">Impressum</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <div class="about-container">
+      <div class="about-text">
+        <h2>Über mich</h2>
+        <p>Der freischaffende spartenübergreifende Künstler und Musiker Manuel Stahl mit ursprünglicher Ausbildung zum Theaterregisseur gibt seit 2016 unter dem Namen „Peter Pan / Soundwerkstatt“ Konzerte als Solomusiker, ebenso tritt er unter diesem Namen als experimenteller Musiker in Form von improvisierten Klangperformances auf, setzt interaktive Klanginstallationen um und kollaboriert als Klangkünstler mit anderen Künstlern für beispielsweise musikalisch begleitete Lesungen oder musikalisch-experimentell begleitete Tanz- oder Theater-Performances.</p>
+        <button class="toggle-button" onclick="toggleAbout()">Mehr über mich</button>
+        <div id="about-more" class="toggle-content">
+          <p>2021 wurde er in Form eines Stipendiums für Künstler*innen aller Sparten im Zusammenhang mit der Corona-Pandemie durch das Ministerium für Wissenschaft, Forschung und Kunst des Landes Baden-Württemberg gefördert und konnte dadurch das Konzeptalbum „5 Places / 5 Songs“ realisieren.</p>
+          <p>The freelance cross-disciplinary artist and musician Manuel Stahl, who originally trained as a theater director, has been giving concerts as a solo musician under the name “Peter Pan / Soundwerkstatt” since 2016. He also appears under this name as an experimental musician in the form of improvised sound performances, creates interactive sound installations and collaborates as a sound artist with other artists for, for example, musically accompanied readings or musically-experimentally accompanied dance- or theater-performances.</p>
+          <p>In 2021 he was supported by the Ministry of Science, Research and Art of the State of Baden-Württemberg in the form of a scholarship for artists of all disciplines in connection with the corona pandemic and was thus able to realize the concept album “5 Places / 5 Songs”.</p>
+        </div>
+      </div>
+      <div class="about-image">
+        <img src="1346c383-dd53-4650-ae4e-a6552cd00fdd.JPG" alt="Manuel Stahl Portrait">
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projekte</h2>
+    <p>Hier entsteht eine Übersicht meiner Projekte – von interaktiven Klanginstallationen über Kollaborationen bis hin zu zukünftigen Ideen.</p>
+  </section>
+
+  <section id="peterpan">
+    <h2>Peter Pan // Soundwerkstatt</h2>
+    <h3>Info</h3>
+    <p>Peter Pan // Soundwerkstatt ist mein Solo Projekt als Musiker. Unter diesem Namen gebe ich Live-Konzerte, veröffentliche Lieder, experimentelle Klangstücke und performe als Klangkünstler mit eigens dafür entwickelten Konzepten und selbstgebauten Instrumenten.</p>
+
+    <h3>Aktuelle Projekte</h3>
+    <p>Beschreibe hier deine laufenden Projekte, Kollaborationen oder Veröffentlichungen.</p>
+    <p><em>Hinweis: Hier werden im Laufe der Zeit weitere Inhalte ergänzt.</em></p>
+
+    <h3>Discografie</h3>
+    <p>Hier findest du aktuelle Alben und Veröffentlichungen. Über die verlinkten Coverbilder gelangst du direkt zu Bandcamp, wo du die Musik kaufen und downloaden kannst.</p>
+    <div class="gallery">
+      <a href="https://peterpansoundwerkstatt.bandcamp.com/album/rumpelkiste" target="_blank">
+        <img src="Album Cover.jpg" alt="Rumpelkiste Albumcover">
+      </a>
+      <a href="https://peterpansoundwerkstatt.bandcamp.com/album/5-places-5-songs" target="_blank">
+        <img src="IMG_0342.jpeg" alt="5 Places / 5 Songs Albumcover">
+      </a>
+    </div>
+  </section>
+
+  <section id="events">
+    <h2>Termine</h2>
+    <p>Aktuell gibt es keine anstehenden größeren Veranstaltungen.<br>
+    Folge mir bei <a href="https://www.instagram.com/peterpan.soundwerkstatt/" target="_blank">Instagram</a>, um auch über kleine Auftritte und Aktionen informiert zu werden.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Kontakt</h2>
+    <p>Schreib mir eine Nachricht: <a href="mailto:manuel.d.k.stahl@gmail.com">manuel.d.k.stahl@gmail.com</a></p>
+    <div class="social">
+      <a href="https://www.youtube.com/@PeterPanSoundwerkstatt" target="_blank"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/youtube.svg" alt="YouTube"></a>
+      <a href="https://peterpansoundwerkstatt.bandcamp.com/?search_item_id%3D1619850729%26search_item_type%3Db%26search_match_part%3D%253F%26search_page_id%3D4650626684%26search_page_no%3D0%26search_rank%3D1=" target="_blank"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/bandcamp.svg" alt="Bandcamp"></a>
+      <a href="https://www.instagram.com/peterpan.soundwerkstatt/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram"></a>
+    </div>
+  </section>
+
+  <section id="impressum">
+    <h2>Impressum & Datenschutzerklärung</h2>
+    <p><strong>Angaben gemäß § 5 TMG:</strong><br>
+    Manuel Stahl<br>
+    Neutorstr. 20<br>
+    89073 Ulm<br>
+    E-Mail: <a href="mailto:manuel.d.k.stahl@gmail.com">manuel.d.k.stahl@gmail.com</a></p>
+
+    <p><strong>Haftungsausschluss:</strong><br>
+    Die Inhalte dieser Website wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte kann jedoch keine Gewähr übernommen werden.</p>
+
+    <p><strong>Datenschutzerklärung:</strong><br>
+    Diese Website verwendet keine Cookies und erhebt keine personenbezogenen Daten. Sollten externe Links (z. B. zu Bandcamp, YouTube, Instagram) genutzt werden, gelten die Datenschutzrichtlinien der jeweiligen Anbieter.</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Manuel Stahl – Alle Rechte vorbehalten.</p>
+  </footer>
+
+</body>
+</html>
